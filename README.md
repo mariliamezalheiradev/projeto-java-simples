@@ -29,9 +29,7 @@ Java JDK instalado (adoptium.net)
 
 Abra o IntelliJ e clique em New Project
 Escolha Java como linguagem e selecione um JDK instalado (se não tiver nenhum, o IntelliJ oferece a opção de baixar um)
-Copie o arquivo para dentro da pasta src do projeto criado
-Abra o arquivo e clique na seta verde ao lado de public class App (ou pressione Shift + F10) para rodar
-O menu do programa aparece no painel Run, na parte de baixo do IntelliJ — é só clicar dentro dele e digitar as respostas normalmente
+Copie o arquivo para dentro da pasta src do projeto criado. Abra o arquivo e clique na seta verde ao lado de public class App (ou pressione Shift + F10) para rodar o menu do programa aparece no painel Run, na parte de baixo do IntelliJ — é só clicar dentro dele e digitar as respostas normalmente
 
 
 ## Exemplo de uso
